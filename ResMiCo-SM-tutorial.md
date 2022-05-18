@@ -93,6 +93,10 @@ To run the workflow:
 snakemake --use-conda -j 4 -F
 ```
 
+### Output
+
+See the [ResMiCo-SM README](https://github.com/leylabmpi/ResMiCo/tree/master/ResMiCo-SM) for info on the output.
+
 # Generate feature table for a real metagenome dataset
 
 ## MAGs & associated reads
@@ -144,3 +148,9 @@ To run the workflow:
 ```
 snakemake --use-conda -j 4 -F
 ```
+
+### Output
+
+See the [ResMiCo-SM README](https://github.com/leylabmpi/ResMiCo/tree/master/ResMiCo-SM) for info on the output.
+
+The feature tables (specifically the `feature_files.tsv` file) can be used for misassembly prediction via ResMiCo.
