@@ -1,1 +1,1 @@
-TODO
+* [ResMiCo-SM tutorial](https://github.com/leylabmpi/ResMiCo/wiki/ResMiCo-SM-tutorial)
