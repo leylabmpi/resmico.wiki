@@ -1,6 +1,8 @@
-# ResMiCo-SM tutorial
+ResMiCo-SM tutorial
+===================
 
 - [ResMiCo-SM tutorial](#resmico-sm-tutorial)
+- [Description](#description)
 - [Install](#install)
 - [Creating a training dataset](#creating-a-training-dataset)
   * [Reference genomes](#reference-genomes)
@@ -12,6 +14,8 @@
   * [Config](#config-1)
   * [Run](#run-1)
     + [Output](#output-1)
+
+# Description
 
 ResMiCo-SM can be used for the following applications:
 
