@@ -35,10 +35,43 @@ genomes_file: genomes_n10/genomes.tsv
 # Output directory
 output_dir: tests/output/n10/
 
+# Temporary output directory (/dev/shm/ for shared memory)
+tmp_dir: /tmp/
+
 [...]
 ```
 
-You can adjust the config.yaml parameters as you'd like (see `params:` further down in the config). 
+You may want to change the `tmp_dir:` or `output_dir:` paths.
+
+By default, the config.yaml is set to run many combinations of simulation parameters (see `params:`), such as:
+
+* community richness
+* community abundance distribution
+* read lengths (bp)
+* sequencing depths (no. paired-end reads)
+* metagenome assemblers
+
+You may want to reduce the number of parameters to speed up the testing. For example, change:
+
+```
+    reads:
+      length:
+        - 100
+        - 150
+      depth:
+        - 1000000
+        - 4000000
+```
+
+to the following:
+
+```
+    reads:
+      length:
+        - 150
+      depth:
+        - 1000000
+``` 
 
 ## Run
 
