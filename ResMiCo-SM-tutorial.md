@@ -1,3 +1,5 @@
+# ResMiCo-SM tutorial
+
 - [ResMiCo-SM tutorial](#resmico-sm-tutorial)
 - [Install](#install)
 - [Creating a training dataset](#creating-a-training-dataset)
@@ -10,8 +12,6 @@
   * [Config](#config-1)
   * [Run](#run-1)
     + [Output](#output-1)
-
-# ResMiCo-SM tutorial
 
 ResMiCo-SM can be used for the following applications:
 
