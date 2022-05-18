@@ -22,8 +22,10 @@ Download a set of 10 reference genomes:
 
 ```
 wget http://ftp.tue.mpg.de/ebio/projects/ResMiCo/genomes_n10.tar.gz
-tar -pzxvf genomes_n10.tar.gz
+tar -pzxvf genomes_n10.tar.gz && rm -f genomes_n10.tar.gz
 ```
+
+## Config
 
 The `config.yaml` in the ResMiCo-SM base directory should already be configured properly:
 
@@ -93,5 +95,52 @@ snakemake --use-conda -j 4 -F
 
 # Generate feature table for a real metagenome dataset
 
-TODO
+## MAGs & associated reads
 
+Download an example dataset of MAGs from the [UHGG](https://doi.org/10.1038/s41587-020-0603-3) and associated metagenome read files (Illumina paired-end reads).
+
+```
+wget http://ftp.tue.mpg.de/ebio/projects/ResMiCo/UHGG_n9.tar.gz
+tar -pzxvf UHGG_n9.tar.gz && rm -f UHGG_n9.tar.gz
+```
+
+## Config
+
+Update the `config.yaml` file in the ResMiCo-SM base directory:
+
+```
+# Input table
+## Table of genomes
+genomes_file: UHGG_n9/genomes.tsv
+
+# Output directory
+output_dir: tests/output/UHGG_n9/
+
+# Temporary output directory (/dev/shm/ for shared memory)
+tmp_dir: /tmp/
+
+[...]
+```
+
+You may want to change the `tmp_dir:` or `output_dir:` paths.
+
+Only some of the parameters matter for generating feature tables from real data (versus simulating datasets);
+see the [ResMiCo-SM README](https://github.com/leylabmpi/ResMiCo/tree/master/ResMiCo-SM) for more info.
+
+## Run
+
+To get a preview of the ResMiCo-SM run: 
+
+```
+snakemake --use-conda -j 4 -Fqn
+```
+
+See `snakemake -h` for info on the parameters used (e.g., `-Fqn`).
+
+> Make sure that the appropriate conda environment is activated in order to use snakemake!
+
+To run the workflow:
+
+```
+snakemake --use-conda -j 4 -F
+```
