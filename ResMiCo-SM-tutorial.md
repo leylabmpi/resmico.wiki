@@ -1,7 +1,6 @@
 ResMiCo-SM tutorial
 ===================
 
-- [ResMiCo-SM tutorial](#resmico-sm-tutorial)
 - [Description](#description)
 - [Install](#install)
 - [Creating a training dataset](#creating-a-training-dataset)
